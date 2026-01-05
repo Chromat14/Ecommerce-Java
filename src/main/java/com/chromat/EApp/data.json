@@ -1,0 +1,23 @@
+[
+    { "name": "Electronics", "description": "Devices and gadgets such as phones, laptops, and accessories." },
+    { "name": "Fashion", "description": "Clothing, footwear, and accessories for men and women." },
+    { "name": "Home Appliances", "description": "Appliances used for daily household needs and convenience." },
+    { "name": "Beauty and Personal Care", "description": "Skincare, haircare, cosmetics, and grooming products." },
+    { "name": "Sports and Fitness", "description": "Equipment and accessories for workouts and outdoor activities." },
+    { "name": "Books", "description": "Educational, fiction, and non fiction books for all readers." },
+    { "name": "Toys and Games", "description": "Toys, board games, and learning kits for children." },
+    { "name": "Groceries", "description": "Daily food items, snacks, and household consumables." },
+    { "name": "Furniture", "description": "Indoor and outdoor furniture for homes and offices." },
+    { "name": "Automotive", "description": "Vehicle accessories, spare parts, and maintenance products." },
+    { "name": "Health and Wellness", "description": "Health supplements, medical devices, and wellness products." },
+    { "name": "Mobile Accessories", "description": "Cases, chargers, cables, and screen protectors." },
+    { "name": "Kitchen Essentials", "description": "Cookware, utensils, and kitchen storage items." },
+    { "name": "Office Supplies", "description": "Stationery, office tools, and work essentials." },
+    { "name": "Footwear", "description": "Shoes, sandals, and slippers for all age groups." },
+    { "name": "Jewelry", "description": "Rings, necklaces, bracelets, and fashion jewelry." },
+    { "name": "Baby Products", "description": "Essentials for babies including clothing, toys, and care items." },
+    { "name": "Pet Supplies", "description": "Food, toys, and accessories for pets." },
+    { "name": "Gaming", "description": "Gaming consoles, accessories, and video games." },
+    { "name": "Travel and Luggage", "description": "Bags, suitcases, and travel accessories." }
+  ]
+
