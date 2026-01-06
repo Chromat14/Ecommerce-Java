@@ -21,8 +21,11 @@ public class CategoryController {
     private CategoryService catService;
 
     @GetMapping("/public/categories")
-    public ResponseEntity<CategoryResponse> getall(){
-        CategoryResponse categories = catService.getAllCategories();
+    public ResponseEntity<CategoryResponse> getall(@RequestParam(defaultValue = "0") Integer pageNumber,
+                                                   @RequestParam(defaultValue = "5")Integer pageSize,
+                                                   @RequestParam(defaultValue = "desc")String sortDir,
+                                                   @RequestParam(defaultValue = "id") String sortBy){
+        CategoryResponse categories = catService.getAllCategories(pageNumber, pageSize, sortDir, sortBy);
         return new ResponseEntity<>(categories,HttpStatus.OK);
     }
 

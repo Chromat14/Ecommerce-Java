@@ -12,6 +12,10 @@ public class CategoryResponse {
     //main content of response body
     private List<CategoryDTO> content;
     //other required parameters for presentation layer
-
-
+    //Pagination metadata
+    private Integer pageSize;
+    private Integer pageNumber;
+    private Integer totalPages;
+    private Long totalElements;
+    private Boolean lastPage;
 }
