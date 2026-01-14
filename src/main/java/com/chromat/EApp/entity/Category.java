@@ -8,6 +8,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import javax.annotation.processing.Generated;
+import java.util.Collection;
 
 @Entity
 @Table(name="category")
@@ -23,6 +24,7 @@ public class Category {
     @Size(min= 3, max=20)
     private String name;
     private String description;
+
 
 
 }
